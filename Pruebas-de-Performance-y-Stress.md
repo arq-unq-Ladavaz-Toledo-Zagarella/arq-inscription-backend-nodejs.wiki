@@ -9,4 +9,4 @@ Para esto simulamos lo que hace el alumno y las consecuencias de lo que hace den
 # Prueba de performance:
 Durante 10 minutos 300 alumnos completan la encuesta de preinscripción.
 
-![Performance](https://ibb.co/g1WQCJ)
+![Performance](https://image.ibb.co/iT8izy/performance.png)
