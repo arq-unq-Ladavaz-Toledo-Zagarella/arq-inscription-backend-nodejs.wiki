@@ -10,3 +10,9 @@ Para esto simulamos lo que hace el alumno y las consecuencias de lo que hace den
 Durante 10 minutos 300 alumnos completan la encuesta de preinscripción.
 
 ![Performance](https://image.ibb.co/iT8izy/performance.png)
+
+# Prueba de stress:
+Abrimos 2000 conexiones que durante 10 minutos están haciendo la preinsciprción.
+
+![Stress](https://image.ibb.co/hO9vCJ/stress.png)
+
