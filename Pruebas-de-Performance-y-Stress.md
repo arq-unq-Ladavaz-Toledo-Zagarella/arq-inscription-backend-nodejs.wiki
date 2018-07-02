@@ -16,3 +16,10 @@ Abrimos 2000 conexiones que durante 10 minutos están haciendo la preinsciprció
 
 ![Stress](https://image.ibb.co/hO9vCJ/stress.png)
 
+Datos sobre CPU y memoria:
+
+![StressCPU](https://image.ibb.co/jQ116d/CPUStress.png)
+
+
+![StressMemory](https://image.ibb.co/nqh2CJ/memory_Stress.png)
+
