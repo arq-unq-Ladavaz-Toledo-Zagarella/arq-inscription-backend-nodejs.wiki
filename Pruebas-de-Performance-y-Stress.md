@@ -6,7 +6,7 @@ Para esto simulamos lo que hace el alumno y las consecuencias de lo que hace den
 * Se carga su encuesta
 * Carga los datos y los envía.
 
-#Configuracion de ambiente:
+# Configuracion de ambiente:
 * App:
   * 1 core
   * 2gb de memoria
