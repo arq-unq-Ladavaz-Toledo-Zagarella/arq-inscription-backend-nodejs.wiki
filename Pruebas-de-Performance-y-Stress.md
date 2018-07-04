@@ -12,8 +12,8 @@ Para esto simulamos lo que hace el alumno y las consecuencias de lo que hace den
   * 2gb de memoria
 
 * Base:
-  *1 core
-  *2gb de memoria
+  * 1 core
+  * 2gb de memoria
 
 
 # Prueba de performance:
