@@ -6,20 +6,26 @@ Para esto simulamos lo que hace el alumno y las consecuencias de lo que hace den
 * Se carga su encuesta
 * Carga los datos y los envía.
 
-# Prueba de performance:
-Durante 10 minutos 300 alumnos completan la encuesta de preinscripción.
+#Configuracion de ambiente:
+* App:
+  * 1 core
+  * 2gb de memoria
 
-![Performance](https://image.ibb.co/iT8izy/performance.png)
+* Base:
+  *1 core
+  *2gb de memoria
+
+
+# Prueba de performance:
+Durante 10 minutos se abre 200 conexiones que hacen la encuesta.
+
+
 
 # Prueba de stress:
-Abrimos 2000 conexiones que durante 10 minutos están haciendo la preinsciprción.
+Abrimos 1000 conexiones que durante 10 minutos están haciendo la preinsciprción.
 
-![Stress](https://image.ibb.co/hO9vCJ/stress.png)
 
 Datos sobre CPU y memoria:
 
-![StressCPU](https://image.ibb.co/jQ116d/CPUStress.png)
 
-
-![StressMemory](https://image.ibb.co/nqh2CJ/memory_Stress.png)
 
