@@ -36,7 +36,15 @@ En esta prueba se aumentaron la cantidad de conexiones cada un minuto hasta lleg
 * 4 MIN : 600 conexiones
 * 5 MIN : 300 conexiones
 
+Resultados:
 
+![STRESS](https://image.ibb.co/n5eruy/stress.png)
+
+## Memoria:
+![MEMORIASTRESS](http://gorgon.nr-assets.net/image/124a44d5-0e4e-44fd-a5ab-b222901c541b?type=area)
+
+## CPU:
+![CPUSTRESS](http://gorgon.nr-assets.net/image/94dcdec6-2595-45f7-ba45-1b1d5d7ea590?type=area)
 Datos sobre CPU y memoria:
 
 
