@@ -57,6 +57,9 @@ Por lo que realizamos la misma prueba de stress pero con esta nueva configuraci√
 
 ## Resultados:
 Comparando estos resultados con los que arrojo la prueba de stress con un solo cpu las mejoras son notables:
+Mientras que en la primer prueba el pico de respuesta es de 2300 ms en este caso solo llega a 1000 ms, ademas de que mejora notablemente el tiempo de respuesta en todos los minutos que se le agregan conexiones.
+
+Tambi√©n se puede ver que el uso de CPU baja, llega a un pico del 90% de uso mientras que en el primer caso llegaba casi al 100%.  
 
 
 ![STREES2CPU](https://image.ibb.co/hHPqnJ/STRESS2_CPU.png)
