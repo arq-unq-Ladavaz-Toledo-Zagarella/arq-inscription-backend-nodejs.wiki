@@ -67,3 +67,6 @@ También se puede ver que el uso de CPU baja, llega a un pico del 90% de uso mie
 ![CPUSTRESS2CPU](http://gorgon.nr-assets.net/image/0369afc0-93a9-41bd-86a9-f2cd2a132157?type=area)
 
 
+# Conclusiones
+
+Luego de estas pruebas las conclusiones que se pueden sacar son que con una configuración de docker con pocos recursos responde de buena manera, soportando el flujo normal que puede llegar a tener esta app. Por otro lado al aumentar los recursos de la app, ésta se comporta mucho mejor y esto sin despilfarrar recursos, tan solo con 2 core y 2 gb la app soporta al rededor de 500 conexiones concurrentes en 10 minutos respondiendo al rededor de 800ms con 4000rpm.
