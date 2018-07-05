@@ -50,5 +50,17 @@ Con respecto a la memoria su uso es normal, todo lo contrario al uso de cpu que 
 ![CPUSTRESS](http://gorgon.nr-assets.net/image/94dcdec6-2595-45f7-ba45-1b1d5d7ea590?type=area)
 
 
+# Se agregan más recursos a la aplicacion
+
+Para jugar un poco con la aplicación y la configuración de docker le agregamos un CPU más para ver si el rendimiento variaba de forma significativa.
+Por lo que realizamos la misma prueba de stress pero con esta nueva configuración.
+
+## Resultados:
+Comparando estos resultados con los que arrojo la prueba de stress con un solo cpu las mejoras son notables:
+
+
+![STREES2CPU](https://image.ibb.co/hHPqnJ/STRESS2_CPU.png)
+![MEMORIASTRESS2CPU](http://gorgon.nr-assets.net/image/ea81363c-9c61-4419-a8ff-b5e89df5f9cd?type=area)
+![CPUSTRESS2CPU](http://gorgon.nr-assets.net/image/0369afc0-93a9-41bd-86a9-f2cd2a132157?type=area)
 
 
