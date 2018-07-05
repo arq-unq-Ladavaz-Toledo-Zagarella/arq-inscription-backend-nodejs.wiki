@@ -17,12 +17,24 @@ Para esto simulamos lo que hace el alumno y las consecuencias de lo que hace den
 
 
 # Prueba de performance:
-Durante 10 minutos se abre 200 conexiones que hacen la encuesta.
+Durante 10 minutos se abren 200 conexiones concurrentes que hacen la encuesta.Como resultado podemos ver que responde entre 80 y 100 ms con alrededor de 421 rpm. Vemos también que la memoria se comporta bien, pero no tanto el rendimiento del cpu que por momentos llega al 90% de uso.
 
+![Performance](https://image.ibb.co/cuF6cJ/Performance.png)
 
+## Memoria:
+![Memoria](https://image.ibb.co/d3qNHJ/memoria_Performance.png)
+
+## CPU:
+![Performance](https://image.ibb.co/c9viPy/cpu_Performance.png)
 
 # Prueba de stress:
-Abrimos 1000 conexiones que durante 10 minutos están haciendo la preinsciprción.
+En esta prueba se aumentaron la cantidad de conexiones cada un minuto hasta llegar a un pico para luego ir bajandolos:
+
+1 MIN : 300 conexiones
+2 MIN : 600 conexiones
+3 MIN : 1200 conexiones
+4 MIN : 600 conexiones
+5 MIN : 300 conexiones
 
 
 Datos sobre CPU y memoria:
