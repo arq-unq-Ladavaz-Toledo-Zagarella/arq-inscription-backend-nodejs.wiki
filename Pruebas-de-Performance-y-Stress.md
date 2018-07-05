@@ -30,11 +30,11 @@ Durante 10 minutos se abren 200 conexiones concurrentes que hacen la encuesta.Co
 # Prueba de stress:
 En esta prueba se aumentaron la cantidad de conexiones cada un minuto hasta llegar a un pico para luego ir bajandolos:
 
-1 MIN : 300 conexiones
-2 MIN : 600 conexiones
-3 MIN : 1200 conexiones
-4 MIN : 600 conexiones
-5 MIN : 300 conexiones
+* 1 MIN : 300 conexiones
+* 2 MIN : 600 conexiones
+* 3 MIN : 1200 conexiones
+* 4 MIN : 600 conexiones
+* 5 MIN : 300 conexiones
 
 
 Datos sobre CPU y memoria:
