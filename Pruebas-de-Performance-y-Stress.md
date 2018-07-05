@@ -11,11 +11,6 @@ Para esto simulamos lo que hace el alumno y las consecuencias de lo que pasa den
   * 1 core
   * 2gb de memoria
 
-* Base:
-  * 1 core
-  * 2gb de memoria
-
-
 # Prueba de performance:
 Durante 10 minutos se abren 200 conexiones concurrentes que hacen la encuesta.Como resultado podemos ver que responde entre 80 y 100 ms con alrededor de 421 rpm. Vemos también que la memoria se comporta bien, pero no tanto el rendimiento del cpu que por momentos llega al 90% de uso.
 
