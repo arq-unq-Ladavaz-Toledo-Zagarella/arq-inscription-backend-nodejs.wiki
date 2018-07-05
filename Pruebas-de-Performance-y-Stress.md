@@ -36,7 +36,7 @@ En esta prueba se aumentaron la cantidad de conexiones cada un minuto hasta lleg
 * 4 MIN : 600 conexiones
 * 5 MIN : 300 conexiones
 
-Resultados:
+## Resultados:
 Una de las primeras cosas que se pueden observar es que la aplicación se comporta de manera aceptable hasta al rededor de las 450 conexiones respondiendo con un promedio de 750 ms. Al aumentar la cantidad de conexiones el tiempo de respuesta sube abruptamente hasta alcanzar valores inaceptables en una aplicación.
 Con respecto a la memoria su uso es normal, todo lo contrario al uso de cpu que cuando llega al tercer minuto alcanza casi el 100% de uso.
 
@@ -48,7 +48,7 @@ Con respecto a la memoria su uso es normal, todo lo contrario al uso de cpu que 
 
 ## CPU:
 ![CPUSTRESS](http://gorgon.nr-assets.net/image/94dcdec6-2595-45f7-ba45-1b1d5d7ea590?type=area)
-Datos sobre CPU y memoria:
+
 
 
 
